@@ -4,7 +4,7 @@ This repository contains 6 Python exercises.
 
 ## Exercises
 
-!. Bank Management System
+1. Bank Management System
 
 2. Class Management System
 
