@@ -27,7 +27,9 @@ def date_to_text(number):
     elif number < 100:
         tens = number // 10
         ones = number % 10
+
         result = persian_numbers[tens + 18]
+        
         if ones != 0 :
             result += "و" + persian_numbers[ones]
         return result
@@ -37,7 +39,7 @@ def date_to_text(number):
         result = persian_numbers[hundreds + 27]
         if remain != 0 :
             result += "و" + date_to_text(remain)
-            return result
+        return result
     else:
         thousands = number // 1000
         remain = number % 1000
@@ -58,3 +60,7 @@ if 1 <= day <= 31 and 1 <= month <= 12 and 0 <= year <= 9999:
     )
 else:
     print("invalid date !!!")
+print(date_to_text(100))
+print(date_to_text(200))
+print(date_to_text(1300))
+print(date_to_text(1400))
