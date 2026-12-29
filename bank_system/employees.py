@@ -26,9 +26,12 @@ def employees_works():
         elif choice == "2":
             card_num = input("enter card number : ")
             if card_num in customers:
-                del customers[card_num]
-                save_data()
-                print("customer removed succesfully!")
+                if customers[card_num]["balancs"] == 0 :
+                    del customers[card_num]
+                    save_data()
+                    print("customer removed succesfully!")
+                else:
+                    print("customer cannot removed because have balance in this account")
             else:
                 print("customer not found!")
         elif choice == "3":
