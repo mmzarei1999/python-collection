@@ -48,9 +48,13 @@ def date_to_text(number):
             result += "و" + date_to_text(remain)
         return result
 print("enter your birthday date part by part : 1.day 2.month 3.year ")
-day = int(input("enter your birth day : "))
-month = int(input("enter your birth month : "))
-year = int(input("enter your birth year : "))
+try:
+    day = int(input("enter your birth day : "))
+    month = int(input("enter your birth month : "))
+    year = int(input("enter your birth year : "))
+except ValueError:
+    print("invalid input! please enter number only!!!")
+    exit()
 if 1 <= month <= 6:
     max_day_in_month = 31
 elif 7 <= month <= 11:
