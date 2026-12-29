@@ -51,7 +51,16 @@ print("enter your birthday date part by part : 1.day 2.month 3.year ")
 day = int(input("enter your birth day : "))
 month = int(input("enter your birth month : "))
 year = int(input("enter your birth year : "))
-if 1 <= day <= 31 and 1 <= month <= 12 and 0 <= year <= 9999:
+if 1 <= month <= 6:
+    max_day_in_month = 31
+elif 7 <= month <= 11:
+    max_day_in_month = 30
+elif month == 12: 
+    max_day_in_month = 29
+else:
+    max_day_in_month = 0
+
+if 1 <= month <= 12 and 1 <= day <= max_day_in_month and 0 <= year <= 9999:
     print("\n your birthday date is : ")
     print(
         persian_day[day - 1],
