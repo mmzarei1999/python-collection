@@ -9,15 +9,18 @@ try:
 except FileNotFoundError:
     data = {
         "employees": {},
-        "customers": {}
+        "customers": {},
+        "admin": {}
     }
 employees = data["employees"]
 customers = data["customers"]
+admin = data.get("admin", {})
 
 def save_data():
     data = {
         "employees": employees,
-        "customers": customers
+        "customers": customers,
+        "admin": admin
     }
     with open(DATA_FILE, "w", encoding="utf-8") as file:
         json.dump(data, file, ensure_ascii=False, indent=4)
