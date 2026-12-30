@@ -16,7 +16,8 @@ def generate_password(length):
     for i in range(length - 4):
         password.append(random.choice(all_charecters))
     random.shuffle(password)
-    result = ""
+    result = "".join(password)
+    return result
     for i in password:
         result += i
     return result
