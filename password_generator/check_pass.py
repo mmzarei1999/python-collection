@@ -17,6 +17,7 @@ def check_password(password):
 
     result = [lower and upper, number, symbol, length]
     score = result.count(True) * 25
+
     print("password strenght :", score)
     if score == 100:
         print("strong password!")
@@ -26,5 +27,5 @@ def check_password(password):
         print("weak password!")
     else:
         print("very weak password try harder!")
-# password = input("enter your password : ")
-# check_password(password) 
+        return score
+    

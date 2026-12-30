@@ -5,7 +5,7 @@ print("2.if you want random pass press 2 ")
 choice = input("choose an option (1 or 2): ")
 if choice == "1":
     password = input("enter your own pass : ")
-    check_password(password)
+    score = check_password(password)
 
 elif choice == "2":
     length = int(input("enter number of charecter : "))
